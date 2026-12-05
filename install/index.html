@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Install</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<h1>Install</h1>
+<p>Wardrobe runs in a browser against a service on the same machine.</p>
+<h2>Requirements</h2>
+<ul>
+  <li>macOS on Apple Silicon, the development machine and the only release gate.</li>
+  <li>Node.js 22.13 or newer in the 22.x line, or Node.js 24.x or 26+.</li>
+  <li>pnpm 11.</li>
+</ul>
+<h2>Start</h2>
+<pre><code>pnpm install
+pnpm dev</code></pre>
+<p>Open &lt;http://127.0.0.1:3000&gt;. The desktop app and the PWA are not part of v1.</p>
+<h2>Local data</h2>
+<p>Startup applies the database migration and writes <code>wardrobe.sqlite</code> in the repository. Set <code>WARDROBE_DB</code> to use another SQLite file. Recordings go to <code>recordings/</code> when recording is on.</p>
+<h2>Next</h2>
+<ul>
+  <li><a href="../privacy/">Privacy</a></li>
+  <li><a href="../stop-behaviour/">Stop behaviour</a></li>
+  <li><a href="../troubleshooting/">Troubleshooting</a></li>
+</ul>
+</main>
+<nav>
+<ul>
+<li><a href="../install/">Install</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../stop-behaviour/">Stop behaviour</a></li>
+<li><a href="../support-matrix/">Support matrix</a></li>
+<li><a href="../troubleshooting/">Troubleshooting</a></li>
+</ul>
+</nav>
+</body>
+</html>

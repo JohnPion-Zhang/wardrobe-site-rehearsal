@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Stop behaviour</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<h1>Stop behaviour</h1>
+<h2>Panic</h2>
+<p>Panic is a global interrupt, not a transition out of one stage (ADR 0003). One press works from any stage, without waiting for the model, the device or the network. It disconnects the device, clears the screen and stops the toy.</p>
+<p>Panic halts the recording and never erases it (ADR 0019). A recording keeps the bytes written before the interrupt, which is the evidence that Panic happened when it did.</p>
+<h2>Cancel and Quit</h2>
+<p>Cancel and Quit remain immediate. Ready needs an attached room stream; after the last stream disconnects, the same generation can reattach for up to three seconds (<code>WARDROBE_TAB_LOSS_GRACE_MS</code>, default and maximum 3000).</p>
+<h2>Where the rules live</h2>
+<p>The hard-coded action table and the envelope limits are in the application, outside the model. The model never chooses the stop path.</p>
+</main>
+<nav>
+<ul>
+<li><a href="../install/">Install</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../stop-behaviour/">Stop behaviour</a></li>
+<li><a href="../support-matrix/">Support matrix</a></li>
+<li><a href="../troubleshooting/">Troubleshooting</a></li>
+</ul>
+</nav>
+</body>
+</html>

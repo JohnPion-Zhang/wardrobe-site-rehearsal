@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Troubleshooting</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<h1>Troubleshooting</h1>
+<h2>The face runtime is missing</h2>
+<p><code>pnpm test:face</code> prints <code>face runtime missing</code> when the interpreter cannot import <code>cv2</code>, <code>numpy</code> and <code>websockets</code>. Run <code>pnpm face:setup</code>, then rerun the command.</p>
+<h2>The commit hook refuses to run</h2>
+<p>The local hook scans staged content with <code>gitleaks</code> and fails closed when the binary is absent. Install gitleaks 8.19 or newer and put it on your <code>PATH</code>. A finding blocks the commit with the secret redacted.</p>
+<h2>Storybook interaction tests cannot find a browser</h2>
+<p>Run <code>pnpm exec playwright install chromium</code> once.</p>
+<h2>The timing gate reports INCONCLUSIVE</h2>
+<p><code>pnpm gate:timing</code> refuses to promote when the one-minute load average is above 10. This is not a pass and not a failure. Retry when the machine is quieter, and keep the first failure.</p>
+<h2>Ready does not appear</h2>
+<p>Ready needs an attached room stream. The owner waits up to <code>WARDROBE_FIRST_STREAM_GRACE_MS</code> (default 10000). Panic, Cancel and Quit stay immediate. Invalid settings fail startup instead of being ignored.</p>
+</main>
+<nav>
+<ul>
+<li><a href="../install/">Install</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../stop-behaviour/">Stop behaviour</a></li>
+<li><a href="../support-matrix/">Support matrix</a></li>
+<li><a href="../troubleshooting/">Troubleshooting</a></li>
+</ul>
+</nav>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Support matrix</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<h1>Support matrix</h1>
+<table>
+<thead>
+  <tr><th>Surface</th><th>What is supported</th><th>Gate</th></tr>
+</thead>
+<tbody>
+  <tr><td>Browser interface</td><td>React app served by the local service at <code>127.0.0.1</code></td><td>v1</td></tr>
+  <tr><td>Node.js</td><td>22.13+ in the 22.x line, 24.x, 26+</td><td>tested</td></tr>
+  <tr><td>pnpm</td><td>11</td><td>tested</td></tr>
+  <tr><td>macOS</td><td>the Apple Silicon development Mac</td><td>the only release gate (ADR 0012)</td></tr>
+  <tr><td>Android toy rig</td><td>native Kotlin BLE peripheral, OnePlus CPH2645 on Android 15</td><td>80 ms p95 phone receipt budget (ADR 0025)</td></tr>
+  <tr><td>Remote runtime model</td><td>explicit opt-in, state-only egress</td><td>opt-in (ADR 0024)</td></tr>
+</tbody>
+</table>
+<h2>No claim</h2>
+<ul>
+  <li>Windows and Linux are not a release gate.</li>
+  <li>A desktop app and a PWA are not built in v1.</li>
+  <li>A 4090 is a ceiling named in the spec, not a gate.</li>
+</ul>
+<p>The gate list is the honest one: what the project actually runs. A platform that is not listed has no measured result.</p>
+</main>
+<nav>
+<ul>
+<li><a href="../install/">Install</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../stop-behaviour/">Stop behaviour</a></li>
+<li><a href="../support-matrix/">Support matrix</a></li>
+<li><a href="../troubleshooting/">Troubleshooting</a></li>
+</ul>
+</nav>
+</body>
+</html>

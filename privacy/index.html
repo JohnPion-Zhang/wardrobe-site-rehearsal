@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<h1>Privacy</h1>
+<p>Wardrobe keeps solo session data on your machine.</p>
+<ul>
+  <li>There is no account and no telemetry.</li>
+  <li>Video, audio and toy commands do not leave the machine. Solo mode has no WebRTC, SFU or TURN path (ADR 0010).</li>
+  <li>v1 runs the interface in a browser against a loopback-only service (ADR 0017).</li>
+  <li>There is no session memory: the session state dies with the process, and the only table is the wardrobe item list (ADR 0021).</li>
+  <li>The runtime model call is the only traffic allowed to leave the machine, and only when you configure a non-local provider. It sends state and option IDs, never media, recordings, the persona, the wardrobe or the session database (ADR 0024).</li>
+</ul>
+<h2>Files on your machine</h2>
+<ul>
+  <li><code>wardrobe.sqlite</code>, the wardrobe items and compiled session rows.</li>
+  <li><code>recordings/</code>, plain local files written while recording is on.</li>
+  <li>Persona face assets used by the face runtime.</li>
+</ul>
+<p>Nothing in this list is uploaded by Wardrobe. Delete the files to remove that data.</p>
+</main>
+<nav>
+<ul>
+<li><a href="../install/">Install</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../stop-behaviour/">Stop behaviour</a></li>
+<li><a href="../support-matrix/">Support matrix</a></li>
+<li><a href="../troubleshooting/">Troubleshooting</a></li>
+</ul>
+</nav>
+</body>
+</html>
